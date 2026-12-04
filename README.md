@@ -16,4 +16,4 @@ python examples/demo.py
 
 Python 3.11+. Structural type compatibility does not establish factual verification or authorization. The source version is 1.1.0; the public extract exposes only the contracts and type modules.
 
-Apache-2.0. AI agents: read AGENTS.md.
+Apache-2.0. AI agents: start with [AGENTS.md](AGENTS.md).
