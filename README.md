@@ -16,4 +16,7 @@ python examples/demo.py
 
 Python 3.11+. Structural type compatibility does not establish factual verification or authorization. The source version is 1.1.0; the public extract exposes only the contracts and type modules.
 
-Apache-2.0. AI agents: start with [AGENTS.md](AGENTS.md).
+[RSAL 1.0](LICENSE), source-available. AI agents: start with [AGENTS.md](AGENTS.md).
+
+## Licensing (prospective)
+[RSAL 1.0](LICENSE): up to two commercial human users free; from the third a commercial license is required for RSAL-covered material. AI agents do not count. Prior Apache-2.0 grants and third-party terms remain valid. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
