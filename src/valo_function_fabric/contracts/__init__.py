@@ -24,6 +24,14 @@ from .function import (
 from .graph import FunctionCall, FunctionEdge, FunctionGraph, FunctionRef
 from .pack import Pack, PackRule
 from .registry import RegistryEntry, RegistrySnapshot, compute_snapshot_hash
+from .webmcp import (
+    HandshakeStatus,
+    PCESelectionPolicy,
+    WebMCPHandshake,
+    WebMCPToolDescriptor,
+    handshake,
+    select_webmcp_tools,
+)
 
 __all__ = [
     "AUTONOMY_ORDER",
@@ -40,8 +48,10 @@ __all__ = [
     "FunctionRef",
     "FunctionStatus",
     "GovernanceChange",
+    "HandshakeStatus",
     "IdempotencyRequirement",
     "JurisdictionRef",
+    "PCESelectionPolicy",
     "Pack",
     "PackRule",
     "Predicate",
@@ -51,7 +61,11 @@ __all__ = [
     "RightsRequirement",
     "RiskClass",
     "TypeRef",
+    "WebMCPHandshake",
+    "WebMCPToolDescriptor",
     "canonical_digest",
     "compute_snapshot_hash",
+    "handshake",
+    "select_webmcp_tools",
     "utcnow",
 ]
